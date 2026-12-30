@@ -40,6 +40,6 @@ Mình xây dựng các công cụ AI tự động hóa, ứng dụng web PWA nh�
 
 [![Website](https://img.shields.io/badge/Website-LuongAI_Store-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://luongai-store.ndl16022001.workers.dev)
 [![Facebook](https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/share/1drXfipnAn/?mibextid=wwXIfr)
-[![TikTok](https://img.shields.io/badge/TikTok-@tramaivui-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@tramaivui)
+[![TikTok](https://img.shields.io/badge/TikTok-@luongisme_01-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@luongisme_01)
 [![Telegram](https://img.shields.io/badge/Telegram-@luongismee-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/luongismee)
 [![Zalo](https://img.shields.io/badge/Zalo-0376.011.602-0068FF?style=for-the-badge&logo=zalo&logoColor=white)](https://zalo.me/0376011602)
